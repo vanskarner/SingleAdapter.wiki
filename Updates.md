@@ -1,1 +1,0 @@
-New updates in relation to the utilities in general
