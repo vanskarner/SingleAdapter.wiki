@@ -1,8 +1,6 @@
-### 1. Initialize `SingleAdapter`
-```java
-SingleAdapter singleAdapter = new SingleAdapter();
-```
-### 2. Create a class that implements BindAdapter and define your listeners
+## Follow the same steps as the [Basic quick start](https://github.com/vanskarner/SingleAdapter/wiki/Basic-quick-start) and consider the following:
+
+### 1. Create a class that implements BindAdapter and define your listeners
 ```java
 class MultiListenerAdapter implements BindAdapter<WomanModel, MultiListenerAdapter.ListenerVH> {
 
@@ -44,7 +42,7 @@ class MultiListenerAdapter implements BindAdapter<WomanModel, MultiListenerAdapt
 
 }
 ```
-### 3. Add the above implementation to your `SingleAdapter` with your listeners
+### 2. Add the above implementation to your SingleAdapter with your listeners
 ```java
 MultiListenerAdapter adapter = new MultiListenerAdapter(new MultiListenerAdapter
         .OnClickMultiListener() {
@@ -68,7 +66,3 @@ MultiListenerAdapter adapter = new MultiListenerAdapter(new MultiListenerAdapter
 });
 singleAdapter.add(adapter);
  ```
-### 4. Set the data to `SingleAdapter` and set singleAdapter in the recyclerview
-```java
- singleAdapter.set(DataProvider.sampleData());
- recyclerView.setAdapter(singleAdapter);
