@@ -1,8 +1,14 @@
-### 1. Initialize `SingleAdapter`
+### 1. Implement BindItem in your model class
+```java
+public class WomanModel implements BindItem{
+    ...
+}
+```
+### 2. Initialize SingleAdapter
 ```java
 SingleAdapter singleAdapter = new SingleAdapter();
 ```
-### 2. Create a class that implements BindAdapter
+### 3. Create a class that implements BindAdapter
 ```java
 class LinearAdapter implements BindAdapter<WomanModel, LinearAdapter.LinearVH> {
 
@@ -35,14 +41,9 @@ class LinearAdapter implements BindAdapter<WomanModel, LinearAdapter.LinearVH> {
     }
 }
 ```
-### 3. Add the above implementation to your `SingleAdapter`
+### 4. Add the BindAdapter implementation, then set the data and finally set singleadapter in the recyclerview
 ```java
  singleAdapter.add(new LinearAdapter());
- ```
-### 4. Set the data to `SingleAdapter`
-```java
  singleAdapter.set(DataProvider.sampleData());
+ recyclerView.setAdapter(singleAdapter);
  ```
-
-## Examples
-![](https://github.com/vanskarner/SingleAdapter/blob/refactoring/info/simple_example.gif)
