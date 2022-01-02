@@ -24,5 +24,5 @@ class GridAdapter implements BindAdapter<WomanModel, GridAdapter.GridVH> {
 ```
 ### 2. Add the BindAdapter implementation
 ```java
- singleAdapter.add(new GridAdapter ());
+ singleAdapter.add(new GridAdapter());
 ```
