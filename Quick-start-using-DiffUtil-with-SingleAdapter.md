@@ -1,4 +1,5 @@
-### DiffUtil is enabled by default. Any change that occurs in the past list will be calculated and animated accordingly.
+## DiffUtil is enabled by default. Any change that occurs in the past list will be calculated and animated accordingly. Follow the same steps as the [Basic quick start](https://github.com/vanskarner/SingleAdapter/wiki/Basic-quick-start) and consider the following:
+
 
 # Custom DiffUtil
 ### 1. Implement BindItem in your model class
@@ -8,11 +9,7 @@ public class MyModel implements BindItem{
     ...
 }
 ```
-### 2. Initialize `SingleAdapter`
-```java
-SingleAdapter singleAdapter = new SingleAdapter();
-```
-### 3. Create your custom DiffUtil extending from BaseDiffCallback
+### 2. Create your custom DiffUtil extending from BaseDiffCallback
 ```java
 public class MyDiff extends BaseDiffCallback<MyModel> {
 
@@ -30,8 +27,7 @@ public class MyDiff extends BaseDiffCallback<MyModel> {
 }
 ```
 
-### 4. Set your custom DiffUtil in singleAdapter and set the data
+### 3. Set your custom DiffUtil in singleAdapter
 ```java
  singleAdapter.set(new MyDiff());
- singleAdapter.set(DataProvider.sampleData());
 ```
