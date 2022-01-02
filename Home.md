@@ -1,4 +1,4 @@
-- [Quick start](https://github.com/vanskarner/SingleAdapter/wiki/SingleAdapter-Class-UML-Diagram)
+- [Quick start](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-with-SingleAdapter)
 - [Quick start using multiple views](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-to-using-multiple-views-with-SingleAdapter)
 - [Quick start using listeners with SingleAdapter](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-using-listeners-with-SingleAdapter)
 - [Quick start using DiffUtil with SingleAdapter](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-using-DiffUtil-with-SingleAdapter)
