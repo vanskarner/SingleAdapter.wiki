@@ -1,3 +1,5 @@
+## Follow the same steps as the [Basic quick start](https://github.com/vanskarner/SingleAdapter/wiki/Basic-quick-start) and consider the following:
+
 ### 1. Create your resource to show it in progress: loading_item.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -15,6 +17,8 @@
 ### 3. Now you can show or hide the progress as needed.
 ```java
  singleAdapter.showProgress();
+```
+```java
  singleAdapter.hideProgress();
 ```
 No need to use `hideProgress()` if you set the data in singleAdapter, because it already contains the function of hiding the progress
