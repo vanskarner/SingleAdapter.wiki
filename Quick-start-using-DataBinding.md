@@ -1,6 +1,10 @@
-## Follow the same steps as the [Basic quick start](https://github.com/vanskarner/SingleAdapter/wiki/Basic-quick-start) and consider the following:
-
-### 1. Create a class that implements BindAdapter and use your DataBinding
+### 1. Implement BindItem in your model class
+```java
+public class WomanModel implements BindItem{
+    ...
+}
+```
+### 2. Create a class that implements BindAdapter and use your DataBinding
 ```java
 class GridAdapter implements BindAdapter<WomanModel, GridAdapter.GridVH> {
 
@@ -22,7 +26,8 @@ class GridAdapter implements BindAdapter<WomanModel, GridAdapter.GridVH> {
 
 }
 ```
-### 2. Add the BindAdapter implementation
+### 3. Add BindAdapter implementation
 ```java
- singleAdapter.add(new GridAdapter());
+SingleAdapter singleAdapter = new SingleAdapter();
+singleAdapter.add(new GridAdapter());
 ```
