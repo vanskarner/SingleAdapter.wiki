@@ -1,6 +1,10 @@
-## Follow the same steps as the [Basic quick start](https://github.com/vanskarner/SingleAdapter/wiki/Basic-quick-start) and consider the following:
-
-### 1. Create your classes that implement BinAdapter
+### 1. Implement BindItem in your model class
+```java
+public class WomanModel implements BindItem{
+    ...
+}
+```
+### 2. Create your classes that implement BinAdapter
 ```java
 class MultiOneAdapter implements BindAdapter<WomanModel, MultiOneAdapter.MultiOneVH> {
 ...
@@ -18,8 +22,9 @@ public boolean filter(WomanModel item) {
     return item.getType() == WomanModel.Type.SECOND;
 }
 ```
-### 2. Add the above implementations to SingleAdapter
+### 3. Add the above implementations to SingleAdapter
 ```java
+SingleAdapter singleAdapter = new SingleAdapter();
 singleAdapter.add(new MultiOneAdapter());
 singleAdapter.add(new MultiSecondAdapter());
 ```
