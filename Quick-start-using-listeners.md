@@ -1,6 +1,10 @@
-## Follow the same steps as the [Basic quick start](https://github.com/vanskarner/SingleAdapter/wiki/Basic-quick-start) and consider the following:
-
-### 1. Create a class that implements BindAdapter and define your listeners
+### 1. Implement BindItem in your model class
+```java
+public class WomanModel implements BindItem{
+    ...
+}
+```
+### 2. Create a class that implements BindAdapter and define your listeners
 ```java
 class MultiListenerAdapter implements BindAdapter<WomanModel, MultiListenerAdapter.ListenerVH> {
 
@@ -42,7 +46,7 @@ class MultiListenerAdapter implements BindAdapter<WomanModel, MultiListenerAdapt
 
 }
 ```
-### 2. Add the above implementation to your SingleAdapter with your listeners
+### 3. Add the above implementation to your SingleAdapter with your listeners
 ```java
 MultiListenerAdapter adapter = new MultiListenerAdapter(new MultiListenerAdapter
         .OnClickMultiListener() {
@@ -64,5 +68,6 @@ MultiListenerAdapter adapter = new MultiListenerAdapter(new MultiListenerAdapter
         showMessage("onClickNameItem->" + item.toString());
     }
 });
+SingleAdapter singleAdapter = new SingleAdapter();
 singleAdapter.add(adapter);
  ```
