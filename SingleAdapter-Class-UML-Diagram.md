@@ -1,4 +1,4 @@
-## You can find the diagram [HERE](https://github.com/vanskarner/SingleAdapter/blob/refactoring/app/src/main/java/com/utility/adapters/Diagram.puml)
+## You can find the diagram [HERE](https://github.com/vanskarner/SingleAdapter/blob/master/singleAdapter/src/main/java/com/vanskarner/singleadapter/Diagram.puml)
 
 ## Requeriments
 To view the diagram using Android studio, install the PlantUML plugin:
