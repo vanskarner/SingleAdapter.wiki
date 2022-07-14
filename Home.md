@@ -4,4 +4,5 @@
 - [Quick start using listeners](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-using-listeners)
 - [Quick start using multiple views](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-using-multiple-views)
 - [Quick start using progress indicator](https://github.com/vanskarner/SingleAdapter/wiki/Quick-start-using-progress-indicator)
+- [Sample visualizations](https://github.com/vanskarner/SingleAdapter/wiki/Sample-visualizations)
 - [SingleAdapter Class UML Diagram](https://github.com/vanskarner/SingleAdapter/wiki/SingleAdapter-Class-UML-Diagram)
