@@ -8,9 +8,9 @@ public class WomanModel implements BindItem{
 ```java
 class MultiListenerAdapter implements BindAdapter<WomanModel, MultiListenerAdapter.ListenerVH> {
 
-    private final OnClickMultiListener listener;
+    private OnClickMultiListener listener;
 
-    public MultiListenerAdapter(OnClickMultiListener listener) {
+    public void setListener(OnClickItemListener listener) {
         this.listener = listener;
     }
 
@@ -48,26 +48,28 @@ class MultiListenerAdapter implements BindAdapter<WomanModel, MultiListenerAdapt
 ```
 ### 3. Add the above implementation to your SingleAdapter with your listeners
 ```java
-MultiListenerAdapter adapter = new MultiListenerAdapter(new MultiListenerAdapter
-        .OnClickMultiListener() {
+MultiListenerAdapter multiListenerAdapter = new MultiListenerAdapter();
+SingleAdapter singleAdapter = new SingleAdapter();
+multiListenerAdapter.setListener(new MultiListenerAdapter.OnClickMultiListener() {
     @Override
     public void onClickItem(int position) {
-        WomanModel item = list.get(position);
+        WomanModel item = singleAdapter.getItem(position);
         showMessage("onClickItem->" + item.toString());
     }
 
     @Override
     public void onClickImageItem(int position) {
-        WomanModel item = list.get(position);
+        WomanModel item = singleAdapter.getItem(position);
         showMessage("onClickImageItem->" + item.toString());
     }
 
     @Override
     public void onClickNameItem(int position) {
-        WomanModel item = list.get(position);
+        WomanModel item = singleAdapter.getItem(position);
         showMessage("onClickNameItem->" + item.toString());
     }
 });
-SingleAdapter singleAdapter = new SingleAdapter();
-singleAdapter.add(adapter);
+singleAdapter.add(multiListenerAdapter);
+singleAdapter.set(DataProvider.sampleData());
+recyclerView.setAdapter(singleAdapter);
  ```
