@@ -7,5 +7,7 @@ To view the diagram using Android studio, install the PlantUML plugin:
 - Restart IDE
 
 If you do not see the diagrams, you should install GraphViz: https://plantuml.com/es/graphviz-dot
-![diagram-17515985967410353802](https://user-images.githubusercontent.com/39975255/153964977-91147c67-b509-48e5-a71c-2d4ab32f41fe.png)
+
+***
+![SingleAdapterDiagram](https://user-images.githubusercontent.com/39975255/180370640-e10a847c-f807-46fc-a8d5-d971168d7b0b.png)
 
