@@ -9,4 +9,6 @@ To view the diagram using Android studio, install the PlantUML plugin:
 If you do not see the diagram, you should install GraphViz: https://plantuml.com/es/graphviz-dot
 
 ***
-![class_diagram_singleadapter](https://user-images.githubusercontent.com/39975255/208549973-16bc11f6-05cc-4e65-af53-6ca84dd5e506.png)
+![diagram-11546609483684816204](https://user-images.githubusercontent.com/39975255/224856069-4bf07442-9d12-4645-abca-67c537532254.png)
+
+
